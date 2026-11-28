@@ -1,0 +1,5 @@
+{
+  "name": "Bacterial RNA-seq in R",
+  "image": "rocker/r-ver:4.4.3",
+  "overrideCommand": true
+}
